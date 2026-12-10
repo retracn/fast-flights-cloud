@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fast-flights-cloud"
-version = "0.1.0"
+version = "0.1.1"
 description = "fast-flights integration that doesn't get blocked: same get_flights() and Flights objects, fetched by a hosted Google Flights API."
 readme = "README.md"
 requires-python = ">=3.10"

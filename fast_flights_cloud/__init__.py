@@ -22,7 +22,7 @@ from fast_flights.pb.flights_pb2 import Passenger
 from fast_flights.querying import Query
 
 __all__ = ["Cloud"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 ACTOR_URL = "https://api.apify.com/v2/acts/automationnation~google-flights-scraper/run-sync-get-dataset-items"
 CABIN = {"economy": "economy", "premium-economy": "premiumEconomy", "business": "business", "first": "first"}

@@ -40,3 +40,21 @@ Searches run the [Google Flights Scraper](https://apify.com/automationnation/goo
 - Want the raw data instead (flight numbers, layovers, legroom, emissions versus typical, a Google Flights link)? Call the Actor directly, or use the [AutomationNation MCP server](https://github.com/retracn/automationnation-mcp) from an AI agent.
 
 MIT licensed. Not affiliated with fast-flights or Google.
+
+## Related drop-ins
+
+Other free, open-source fixes for popular libraries that broke, all by the same author:
+
+| Fixes | Install |
+|---|---|
+| [pytrends without 429 errors](https://github.com/retracn/pytrends-cloud) | `pip install pytrends-apify` |
+| [youtube-transcript-api that works on servers](https://github.com/retracn/youtube-transcript-cloud) | `pip install youtube-transcript-apify` |
+| [googlesearch-python with results again](https://github.com/retracn/googlesearch-cloud) | `pip install googlesearch-cloud` |
+| [youtube-search-python without the httpx proxies error](https://github.com/retracn/youtube-search-cloud) | `pip install youtube-search-cloud` |
+| [JobSpy with Google Jobs working](https://github.com/retracn/jobspy-google) | `pip install jobspy-google` |
+| [youtube-transcript (npm) in production](https://github.com/retracn/youtube-transcript-cloud-js) | `npm install youtube-transcript-cloud` |
+| [google-trends-api with dailyTrends working](https://github.com/retracn/google-trends-api-cloud) | `npm install google-trends-api-cloud` |
+| [app-store-scraper reviews past 500](https://github.com/retracn/app-store-scraper-cloud) | `npm install app-store-scraper-cloud` |
+| [Amadeus flight search after the shutdown](https://github.com/retracn/amadeus-cloud) | `npm install amadeus-cloud` |
+
+Prefer one connection for AI agents? The [AutomationNation MCP server](https://github.com/retracn/automationnation-mcp) gives Claude, Cursor and ChatGPT the same data as tools.
